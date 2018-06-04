@@ -25,9 +25,5 @@ We have affordable pricing plans are designed especially for small tasks. Shopif
 Carson [Shopify experts](https://heycarson.com/) have dedicated support team to help Shopify sellers to take their store to the next level.
 Read the retailer's privacy policy before making a purchase. You want to find out how they protect your information, what details they will require and what terms you are agreeing to if you make a purchase from them. If you don't like what you read in the policy, consider contacting the retailer. Do not buy anything from that store if you disagree with their policies.
 
-If you find a great product on your favorite site, search for it in a search engine before you buy it. Make note of the model number or brand, and do a quick search to make sure you can't get it cheaper from somewhere else. You might be able to save a few dollars that way.
 
-When you are making any purchases online and you are required to make a user account, never use the same passwords that you use on other websites. Do not use your e-mail or banking password to make an account to buy shoes from a web retailer. If someone was able to see this password, they could have access to more than just your profile on the retailer's store.
-
-When you are able to start saving money by shopping online, thanks to reading these tips, you will feel amazing. The ability to get what you want for less brings a rush with it like no other. Just put these tips to use and you will be saving in no time!
 
